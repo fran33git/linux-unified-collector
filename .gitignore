@@ -805,3 +805,9 @@ AGENTS.md
 .memory/
 *.prompt
 *.chat
+
+### Sync ###
+# Sync
+.sync-config
+.sync-config.json
+.sync-log
