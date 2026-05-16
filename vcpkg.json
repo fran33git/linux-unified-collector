@@ -1,0 +1,16 @@
+{
+  "name": "luc-native",
+  "version": "1.0.0",
+  "dependencies": [
+    "spdlog",
+    "glaze",
+    "cli11",
+    "nlohmann-json",
+    "bshoshany-thread-pool",
+    "gtest",
+    "libarchive",
+    "curl",
+    "openssl"
+  ],
+  "builtin-baseline": "99a97de2cb371449d4fb9dc970f2ac562d689ec2"
+}
